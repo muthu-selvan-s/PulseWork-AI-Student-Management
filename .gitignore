@@ -1,0 +1,20 @@
+
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Uploaded files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build files
+dist/
+build/
