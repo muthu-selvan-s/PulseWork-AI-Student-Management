@@ -3,7 +3,7 @@ import axios from "axios";
 const API_URL=`${import.meta.env.VITE_API_URL}/api/students`;
 
 const API = axios.create({
-    baseURL: "http://localhost:5000/api/students",
+    baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api/students",
     withCredentials: true
 });
 
