@@ -5,12 +5,10 @@ import studentRouter from "./route/studentRouter.js";
 import cors from "cors";
 import cookieParser from "cookie-parser";
 import aiRouter from "./route/aiRouter.js";
+import corsOptions from "./config/corsOptions.js";
 
 const app=express();
-app.use(cors({
-    origin:process.env.CLIENT_URL,
-    credentials:true
-}));
+app.use(cors(corsOptions));
 //read json data from request body
 app.use(express.json());
 app.use("/api/ai",aiRouter);
